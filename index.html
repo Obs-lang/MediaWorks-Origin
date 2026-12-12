@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Media Works by Origin: video editing, Shorts and Reels, colour grading and photo art for creators, travel channels and brands.">
+<link rel="icon" href="img/logo-mark.png">
+<title>Media Works by Origin</title>
+<meta name="claude:search" content="Portfolio site for Origin Business Solutions' video and photo editing work. Visitors browse YouTube channels and Instagram pages edited by Origin, viral reel view counts, before-and-after colour grading sliders and a photo-art sample. Dark, cinematic agency portfolio with purple accents, like a creative studio showreel page.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: an agency showreel page sent to a prospective client
+   IDEA a film studio's reel: dark screening room, footage is the hero
+   PICTURE full-bleed graded aerial of Jaisalmer fort, then the work as large thumbnails
+   COLOUR near-black ground, warm white ink, Origin purple #6b3cf0, lilac #cdbcff
+   TYPE Inter Tight display + Inter text
+   LAYOUT laptop: hero image full width with title bottom-left; work in 2-up cards. phone: stacked */
+:root{color-scheme:dark;--bg:#0b0a10;--panel:#15131d;--line:#2a2636;--ink:#f4f2f8;--mute:#a8a3b6;--brand:#6b3cf0;--lilac:#cdbcff}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;margin:0;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(5vw,16px);background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo img{width:38px;height:38px}
+.logo span{display:flex;flex-direction:column;line-height:1}
+.logo b{font-family:"Inter Tight";font-size:19px;letter-spacing:.14em;font-weight:600}
+.logo small{font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--mute);margin-top:4px}
+nav .links{display:flex;gap:22px;font-size:14px;color:var(--mute)}
+nav .links a{text-decoration:none}
+nav .links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;background:var(--brand);color:#fff;text-decoration:none;font-weight:600;font-size:15px;white-space:nowrap}
+.btn:hover{background:#7d52ff}
+.btn.ghost{background:transparent;border:1px solid #ffffff55}
+.btn.ghost:hover{background:#ffffff14}
+.hero{position:relative;min-height:min(88svh,820px);display:flex;align-items:flex-end;background:#000}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.78}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0b0a1000 35%,#0b0a10f0 100%)}
+.hero .wrap{position:relative;z-index:1;width:100%}
+.hero h1{font-size:clamp(52px,10vw,132px);font-weight:700}
+.hero h1 small{display:block;font-size:clamp(20px,2.4vw,32px);font-weight:500;letter-spacing:0;margin-top:10px;color:var(--lilac)}
+.hero p{font-size:clamp(17px,1.6vw,20px);color:#e4e0ee;max-width:46ch;margin:18px 0 26px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.bigstat{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 14px;margin:0 0 26px}
+.bigstat b{font-family:"Inter Tight";font-size:clamp(40px,5vw,64px);font-weight:700;letter-spacing:-.03em;line-height:1;color:#fff}
+.bigstat span{font-size:17px;color:#e4e0ee}
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 32px;margin-bottom:28px}
+.head h2{font-size:clamp(32px,4.4vw,52px)}
+.head p{color:var(--mute);max-width:46ch;margin:0}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.card{display:block;text-decoration:none;border-radius:18px;overflow:hidden;background:var(--panel);border:1px solid var(--line);transition:transform .25s,border-color .25s}
+a.card:hover{transform:translateY(-4px);border-color:var(--brand)}
+.thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#000}
+.thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+a.card:hover .thumb img{transform:scale(1.04)}
+.badge{position:absolute;left:14px;top:14px;display:flex;align-items:center;gap:7px;padding:6px 11px;border-radius:999px;background:#000000b0;font-size:13px;font-weight:600}
+.play{position:absolute;left:50%;top:50%;width:72px;height:72px;margin:-36px 0 0 -36px;border-radius:50%;background:#ffffffe6;display:grid;place-items:center;box-shadow:0 6px 30px #0008}
+.play svg{width:26px;height:26px;margin-left:4px;fill:#0b0a10}
+.grid3y{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.grid3y .meta{flex-direction:column;align-items:flex-start;gap:10px}
+.ph{position:absolute;inset:0;background:radial-gradient(120% 90% at 30% 20%,#4a25c4,#15131d 75%)}
+.meta{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px 20px}
+.meta h3{font-size:22px}
+.meta p{margin:4px 0 0;color:var(--mute);font-size:14px}
+.go{flex:none;font-size:14px;font-weight:600;color:var(--lilac);white-space:nowrap}
+.yt{color:#ff3b3b}.ig{color:#ff5fa2}
+.reels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.reel{position:relative;display:block;aspect-ratio:9/16;border-radius:18px;overflow:hidden;text-decoration:none;background:radial-gradient(120% 80% at 30% 20%,#3a1f9a,#15131d 70%);border:1px solid #3b2a7a;transition:transform .25s,border-color .25s}
+.reel:hover{transform:translateY(-4px);border-color:var(--lilac)}
+.reel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.reel::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0000 45%,#000c)}
+.reel .play{width:56px;height:56px;margin:-28px 0 0 -28px;z-index:1}
+.reel .play svg{width:20px;height:20px}
+.reel .views{position:absolute;left:16px;right:16px;bottom:16px;z-index:1}
+.reel .views b{display:block;font-family:"Inter Tight";font-size:clamp(28px,3vw,40px);letter-spacing:-.02em;line-height:1}
+.reel .views span{font-size:14px;color:#e4e0ee}
+.ba{position:relative;aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:#000;user-select:none}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ba .before{clip-path:inset(0 calc(100% - var(--x,50%)) 0 0)}
+.ba .bar{position:absolute;top:0;bottom:0;left:var(--x,50%);width:2px;margin-left:-1px;background:#fff;pointer-events:none}
+.ba .knob{position:absolute;top:50%;left:var(--x,50%);width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:#fff;color:#0b0a10;display:grid;place-items:center;font-weight:700;font-size:15px;pointer-events:none;box-shadow:0 4px 18px #0007}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ba .tag{position:absolute;bottom:14px;padding:5px 10px;border-radius:999px;background:#000000b0;font-size:13px;font-weight:600;pointer-events:none}
+.ba .tl{left:14px}.ba .tr{right:14px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.cap{margin:12px 2px 0;color:var(--mute);font-size:15px}
+.cap b{color:var(--ink);font-weight:600}
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.gallery img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:12px;display:block}
+.gallery .wide{grid-column:span 2}
+.gallery .wide img{aspect-ratio:auto;height:100%}
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.svc div{background:var(--panel);padding:24px}
+.svc h3{font-size:20px;margin-bottom:8px}
+.svc p{margin:0;color:var(--mute);font-size:15px}
+.beyond{margin-top:20px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;padding:22px 24px;border-radius:18px;background:linear-gradient(100deg,#2b1670,#15131d);border:1px solid #3b2a7a}
+.beyond p{margin:0;font-family:"Inter Tight";font-size:20px;font-weight:600}
+.beyond ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.beyond li{padding:8px 14px;border-radius:999px;border:1px solid #ffffff33;font-size:15px;white-space:nowrap}
+.contact{background:var(--brand)}
+.contact .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:32px;align-items:end}
+.contact h2{font-size:clamp(36px,5vw,64px)}
+.contact p{color:#ece6ff;margin:14px 0 0;max-width:44ch}
+.contact dl{margin:0;display:grid;gap:14px}
+.contact dt{font-size:13px;color:#d9ceff}
+.contact dd{margin:2px 0 0;font-size:18px;font-weight:600;overflow-wrap:anywhere}
+.contact .btn{background:#fff;color:#2a1270;margin-top:24px}
+footer{padding:22px max(5vw,16px) calc(22px + env(safe-area-inset-bottom,0px));color:var(--mute);font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;border-top:1px solid var(--line)}
+@media(max-width:900px){.grid3y{grid-template-columns:repeat(2,minmax(0,1fr))}.reels{grid-template-columns:repeat(2,minmax(0,1fr))}.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}.grid3 .ba-wrap:last-child{grid-column:span 2}.grid3 .ba-wrap:last-child .ba{aspect-ratio:3/2}}
+@media(max-width:720px){nav .links{display:none}.contact .wrap{grid-template-columns:1fr}}
+@media(max-width:600px){.grid2,.grid3,.grid3y,.svc{grid-template-columns:1fr}.logo small{display:none}.grid3 .ba-wrap:last-child{grid-column:auto}.grid3 .ba-wrap:last-child .ba{aspect-ratio:4/5}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.meta{flex-direction:column;align-items:flex-start}.hero{min-height:78svh}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<nav>
+  <a class="logo" href="#top" aria-label="Origin Business Solutions"><img src="img/logo-mark.png" alt=""><span><b>ORIGIN</b><small>Business Solutions</small></span></a>
+  <div class="links"><a href="#video">Video</a><a href="#instagram">Instagram</a><a href="#photo">Photo</a><a href="#contact">Contact</a></div>
+  <a class="btn" href="https://wa.me/917828553478">WhatsApp us</a>
+</nav>
+
+<header class="hero band" id="top">
+  <img src="img/fort.jpg" alt="Aerial view of Jaisalmer fort at golden hour, graded by Origin">
+  <div class="wrap">
+    <h1>Media Works<small>by Origin</small></h1>
+    <p>Video editing, Shorts and Reels, colour grading and photo art for creators, travel channels and brands.</p>
+    <div class="bigstat"><b>5M+</b><span>views across Meta and YouTube</span></div>
+    <div class="cta"><a class="btn" href="#video">See the work</a><a class="btn ghost" href="#contact">Start a project</a></div>
+  </div>
+</header>
+
+<section class="band" id="video">
+  <div class="wrap">
+    <div class="head"><h2>YouTube</h2><p>Long-form films and Shorts edited by Origin. Tap a card to watch on YouTube.</p></div>
+    <div class="grid3y" id="yt"></div>
+  </div>
+</section>
+
+<section class="band" id="instagram" style="padding-top:0">
+  <div class="wrap">
+    <div class="head"><h2>Instagram</h2><p>Reels, grading and feed content for photographers and businesses.</p></div>
+    <div class="grid2" id="ig"></div>
+  </div>
+</section>
+
+<section class="band" id="viral" style="padding-top:0">
+  <div class="wrap">
+    <div class="head"><h2>Reels that went viral</h2><p><b style="color:var(--ink)">5M+ views across Meta and YouTube</b> on content we edited. Tap a Reel to watch it on Instagram.</p></div>
+    <div class="reels" id="vr"></div>
+  </div>
+</section>
+
+<section class="band" id="photo" style="background:#0f0d16">
+  <div class="wrap">
+    <div class="head"><h2>Colour grading &amp; photo art</h2><p>Drag the slider to compare the original with our edit.</p></div>
+    <div class="grid3">
+      <div class="ba-wrap"><div class="ba"><img src="img/monk-after.jpg" alt="Monk photo after grading"><img class="before" src="img/monk-before.jpg" alt="Monk photo before grading"><span class="bar"></span><span class="knob">⇆</span><span class="tag tl">Before</span><span class="tag tr">After</span><input type="range" min="0" max="100" value="50" aria-label="Compare monk photo"></div><p class="cap"><b>Travel portrait.</b> Instagram-style grade with warm highlights and teal shadows.</p></div>
+      <div class="ba-wrap"><div class="ba"><img src="img/lantern-after.jpg" alt="Lantern photo after grading"><img class="before" src="img/lantern-before.jpg" alt="Lantern photo before grading"><span class="bar"></span><span class="knob">⇆</span><span class="tag tl">Before</span><span class="tag tr">After</span><input type="range" min="0" max="100" value="50" aria-label="Compare lantern photo"></div><p class="cap"><b>Street at night.</b> Richer lantern glow, cleaner blacks, 4:5 feed crop.</p></div>
+      <div class="ba-wrap"><div class="ba"><img src="img/art-after.jpg" alt="Photo art version"><img class="before" src="img/art-before.jpg" alt="Original photo"><span class="bar"></span><span class="knob">⇆</span><span class="tag tl">Original</span><span class="tag tr">Photo art</span><input type="range" min="0" max="100" value="50" aria-label="Compare photo art"></div><p class="cap"><b>Photo art.</b> One real photo, one surreal idea.</p></div>
+    </div>
+    <div class="gallery" style="margin-top:28px">
+      <img src="img/roads.jpg" alt="Drone shot of twin roads through forest"><img src="img/palace.jpg" alt="Karni Mahal on Jaisamand island"><img src="img/pond.jpg" alt="Resort lily pond"><img src="img/plane.jpg" alt="Black and white street shot with a low plane">
+      <img src="img/highway.jpg" alt="Expressway interchange at sunset"><img src="img/interior.jpg" alt="Heritage hotel interior"><img src="img/bridge.jpg" alt="Sea link in morning fog"><img src="img/fort.jpg" alt="Jaisalmer fort aerial">
+    </div>
+  </div>
+</section>
+
+<section class="band" id="services">
+  <div class="wrap">
+    <div class="head"><h2>What we do</h2><p>Complete video and photo production: short and long-form content for social media platforms, for creators, travel channels and brands.</p></div>
+    <div class="svc">
+      <div><h3>Video production</h3><p>End-to-end production, from concept and shoot to final edit, for YouTube, Instagram and ads.</p></div>
+      <div><h3>Long-form editing</h3><p>Selects, pacing, sound clean-up, colour matching, titles and chapters.</p></div>
+      <div><h3>Shorts &amp; Reels</h3><p>Vertical cuts with strong hooks, subtitles and the same grade.</p></div>
+      <div><h3>Photo production</h3><p>Shoots, colour grading with a signature look, and concept-led photo art.</p></div>
+    </div>
+    <div class="beyond">
+      <p>Beyond media, Origin also delivers</p>
+      <ul><li>360° marketing solutions</li><li>Branding &amp; identity</li><li>Web development</li><li>App development</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Have footage waiting? Let's edit it.</h2>
+      <p>Send us one video and we'll show you the style before you commit.</p>
+      <a class="btn" href="https://wa.me/917828553478">Chat on WhatsApp</a>
+    </div>
+    <dl>
+      <div><dt>WhatsApp / phone</dt><dd>+91 78285 53478</dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:originbusinesssolution@gmail.com">originbusinesssolution@gmail.com</a></dd></div>
+      <div><dt>Studio</dt><dd>Bhopal, India · working with clients worldwide</dd></div>
+    </dl>
+  </div>
+</section>
+
+<footer><span>© 2026 Origin Business Solutions</span><span>Media Works</span></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const play='<span class="play"><svg viewBox="0 0 24 24"><path d="M6 4l15 8-15 8z"/></svg></span>';
+const yt=[
+  {name:'Shoaib Khan',sub:'Long-form travel film on YouTube',url:'https://youtu.be/n-DbqB4iNrU',img:'img/roads.jpg',badge:'Long-form'},
+  {name:'Cinematic drone shots',sub:'Slow, steady and low: aerial storytelling',url:'https://youtube.com/shorts/o8bSPYOmlEQ',img:'img/drone.jpg',badge:'Shorts'},
+  {name:'Streamer content',sub:'Helped a streamer with some of her content',url:'https://youtu.be/CnZHkMwSJvs',img:'img/streamer.jpg',badge:'Streamer'}
+];
+const ig=[
+  {name:'Shoaib Khan',sub:'India’s first red table-top road, Madhya Pradesh',url:'https://www.instagram.com/reel/Df8eJTbxFem/',img:'img/ig-road.jpg',badge:'Reel'},
+  {name:'Eleganza Estate Solutions',sub:'Real estate Reels and feed',url:'https://www.instagram.com/eleganzaestatesolutions/',img:'img/eleganza.jpg'}
+];
+/* Viral reels: add view counts (e.g. '1.2M') and thumbnail paths (img:'img/reel1.jpg') here. */
+const viral=[
+  {url:'https://www.instagram.com/reel/DbiCeKBMrEG/',views:'',img:'img/reel1.jpg'},
+  {url:'https://www.instagram.com/reel/Dfl3oF6t8YV/',views:'',img:'img/reel2.jpg'},
+  {url:'https://www.instagram.com/reel/Dfl3KgRN73j/',views:'',img:'img/reel3.jpg'},
+  {url:'https://www.instagram.com/reel/DHoBmB8IyN0/',views:'',img:'img/reel4.jpg'}
+];
+document.getElementById('yt').innerHTML=yt.map(c=>`<a class="card" href="${esc(c.url)}" target="_blank" rel="noopener"><div class="thumb">${c.img?`<img src="${esc(c.img)}" alt="">`:'<span class="ph"></span>'}<span class="badge"><span class="yt">▶</span>${esc(c.badge)}</span>${play}</div><div class="meta"><div><h3>${esc(c.name)}</h3><p>${esc(c.sub)}</p></div><span class="go">Watch on YouTube →</span></div></a>`).join('');
+document.getElementById('ig').innerHTML=ig.map(c=>`<a class="card" href="${esc(c.url)}" target="_blank" rel="noopener"><div class="thumb"><img src="${esc(c.img)}" alt=""><span class="badge"><span class="ig">●</span>${esc(c.badge||'Instagram')}</span>${c.badge?play:''}</div><div class="meta"><div><h3>${esc(c.name)}</h3><p>${esc(c.sub)}</p></div><span class="go">View on Instagram →</span></div></a>`).join('');
+document.getElementById('vr').innerHTML=viral.map(v=>`<a class="reel" href="${esc(v.url)}" target="_blank" rel="noopener">${v.img?`<img src="${esc(v.img)}" alt="">`:''}${play}<span class="views">${v.views?`<b>${esc(v.views)}</b><span>views</span>`:'<b style="font-size:22px">Viral Reel</b><span>Watch on Instagram</span>'}</span></a>`).join('');
+document.querySelectorAll('.ba').forEach(b=>{const r=b.querySelector('input');const set=()=>b.style.setProperty('--x',r.value+'%');r.addEventListener('input',set);set();});
+}
+</script>
+
+</html>
